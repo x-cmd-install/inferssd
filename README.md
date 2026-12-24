@@ -14,15 +14,15 @@ x install inferssd
 
 ## Code insight
 
-Total: **938,944** lines of code across **1474** files in the top 5 languages.
+Total: **960,085** lines of code across **1491** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 468,349 | 30,463 | 65,737 | 755 |
-| CHeader | 136,559 | 27,235 | 24,109 | 344 |
-| Python | 81,222 | 3,105 | 12,091 | 289 |
+| Cpp | 485,732 | 31,617 | 67,103 | 769 |
+| CHeader | 137,324 | 27,437 | 24,179 | 347 |
+| Python | 82,023 | 3,136 | 12,154 | 289 |
 | Json | 57,456 | 0 | 11 | 44 |
-| C | 44,195 | 2,452 | 9,527 | 42 |
+| C | 44,247 | 2,452 | 9,533 | 42 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **938,944** lines of code across **1474** files in the top 5 languages.
 ## Release
 
 - **Latest**: `261222.730` (2026-12-22)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,183 · **Forks**: 152 · **Open issues**: 60 · **Contributors**: 19
+- **Stars**: 1,073 · **Forks**: 151 · **Open issues**: 61 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 648 · **Open PRs**: 43 · **Closed issues**: 41 · **Open issues**: 19 · **Commits**: 742
+- **Releases**: 24 · **Merged PRs**: 693 · **Open PRs**: 37 · **Closed issues**: 46 · **Open issues**: 15 · **Commits**: 787
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 16 | 394 | 42 | 13 | 14 | 369 |
-| last60d | 2026-10-24 | 24 | 604 | 43 | 41 | 19 | 601 |
-| 90d | 2026-09-24 | 24 | 648 | 43 | 41 | 19 | 742 |
-| last180d | 2026-06-26 | 24 | 648 | 43 | 41 | 19 | 742 |
-| 360d | 2025-12-28 | 24 | 648 | 43 | 41 | 19 | 742 |
-| last720d | 2025-01-02 | 24 | 648 | 43 | 41 | 19 | 742 |
+| 30d | 2026-11-24 | 16 | 432 | 36 | 17 | 10 | 414 |
+| last60d | 2026-10-25 | 24 | 649 | 37 | 46 | 15 | 646 |
+| 90d | 2026-09-25 | 24 | 693 | 37 | 46 | 15 | 787 |
+| last180d | 2026-06-27 | 24 | 693 | 37 | 46 | 15 | 787 |
+| 360d | 2025-12-29 | 24 | 693 | 37 | 46 | 15 | 787 |
+| last720d | 2025-01-03 | 24 | 693 | 37 | 46 | 15 | 787 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for inferssd lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:17:12Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:48:34Z._
