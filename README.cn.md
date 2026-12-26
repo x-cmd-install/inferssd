@@ -14,15 +14,15 @@ x install inferssd
 
 ## 代码洞察
 
-合计: **960,085** 行代码（覆盖前 5 种语言、共 **1491** 个文件）。
+合计: **982,192** 行代码（覆盖前 5 种语言、共 **1518** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 485,732 | 31,617 | 67,103 | 769 |
-| CHeader | 137,324 | 27,437 | 24,179 | 347 |
-| Python | 82,023 | 3,136 | 12,154 | 289 |
+| Cpp | 499,406 | 32,297 | 68,117 | 792 |
+| CHeader | 138,377 | 27,635 | 24,294 | 351 |
+| Python | 83,355 | 3,168 | 12,293 | 289 |
 | Json | 57,456 | 0 | 11 | 44 |
-| C | 44,247 | 2,452 | 9,533 | 42 |
+| C | 50,060 | 2,474 | 10,140 | 42 |
 
 ## 源代码
 
@@ -32,41 +32,41 @@ x install inferssd
 
 ## 发布
 
-- **最新版本**: `261222.730` (2026-12-22)
-- **最近提交**: 2026-12-24
+- **最新版本**: `261225.846` (2026-12-25)
+- **最近提交**: 2026-12-26
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 1,073 · **Fork**: 151 · **开放 issue**: 61 · **贡献者**: 20
+- **Star**: 1,082 · **Fork**: 151 · **开放 issue**: 62 · **贡献者**: 20
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 693 · **开放 PR**: 37 · **已关闭 issue**: 46 · **开放 issue**: 15 · **提交数**: 787
+- **发布数**: 25 · **已合并 PR**: 764 · **开放 PR**: 37 · **已关闭 issue**: 46 · **开放 issue**: 16 · **提交数**: 858
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 16 | 432 | 36 | 17 | 10 | 414 |
-| last60d | 2026-10-25 | 24 | 649 | 37 | 46 | 15 | 646 |
-| 90d | 2026-09-25 | 24 | 693 | 37 | 46 | 15 | 787 |
-| last180d | 2026-06-27 | 24 | 693 | 37 | 46 | 15 | 787 |
-| 360d | 2025-12-29 | 24 | 693 | 37 | 46 | 15 | 787 |
-| last720d | 2025-01-03 | 24 | 693 | 37 | 46 | 15 | 787 |
+| 30d | 2026-11-26 | 15 | 477 | 36 | 15 | 10 | 485 |
+| last60d | 2026-10-27 | 25 | 716 | 37 | 46 | 16 | 717 |
+| 90d | 2026-09-27 | 25 | 764 | 37 | 46 | 16 | 858 |
+| last180d | 2026-06-29 | 25 | 764 | 37 | 46 | 16 | 858 |
+| 360d | 2025-12-31 | 25 | 764 | 37 | 46 | 16 | 858 |
+| last720d | 2025-01-05 | 25 | 764 | 37 | 46 | 16 | 858 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [inferssd-261222.730-macos-arm64.tar.gz](https://github.com/wici-ai/inferssd/releases/download/261222.730/inferssd-261222.730-macos-arm64.tar.gz) | 26.7 MiB | `native/darwin/arm64` |
-| [inferssd-261222.730-windows-x64-cuda.zip](https://github.com/wici-ai/inferssd/releases/download/261222.730/inferssd-261222.730-windows-x64-cuda.zip) | 708.2 MiB | `native/win/x64` |
-| [inferssd-261222.730-windows-x64-vulkan.zip](https://github.com/wici-ai/inferssd/releases/download/261222.730/inferssd-261222.730-windows-x64-vulkan.zip) | 54.1 MiB | `native/win/x64` |
-| [install.ps1](https://github.com/wici-ai/inferssd/releases/download/261222.730/install.ps1) | 45.7 KiB | `other` |
-| [install.sh](https://github.com/wici-ai/inferssd/releases/download/261222.730/install.sh) | 12.4 KiB | `other` |
-| [latest-macos.json](https://github.com/wici-ai/inferssd/releases/download/261222.730/latest-macos.json) | 608 B | `native/darwin/x64` |
-| [latest-windows-cuda.json](https://github.com/wici-ai/inferssd/releases/download/261222.730/latest-windows-cuda.json) | 825 B | `native/win/x64` |
-| [latest-windows-vulkan.json](https://github.com/wici-ai/inferssd/releases/download/261222.730/latest-windows-vulkan.json) | 678 B | `native/win/x64` |
+| [inferssd-261225.846-macos-arm64.tar.gz](https://github.com/wici-ai/inferssd/releases/download/261225.846/inferssd-261225.846-macos-arm64.tar.gz) | 26.9 MiB | `native/darwin/arm64` |
+| [inferssd-261225.846-windows-x64-cuda.zip](https://github.com/wici-ai/inferssd/releases/download/261225.846/inferssd-261225.846-windows-x64-cuda.zip) | 711.3 MiB | `native/win/x64` |
+| [inferssd-261225.846-windows-x64-vulkan.zip](https://github.com/wici-ai/inferssd/releases/download/261225.846/inferssd-261225.846-windows-x64-vulkan.zip) | 54.3 MiB | `native/win/x64` |
+| [install.ps1](https://github.com/wici-ai/inferssd/releases/download/261225.846/install.ps1) | 45.7 KiB | `other` |
+| [install.sh](https://github.com/wici-ai/inferssd/releases/download/261225.846/install.sh) | 12.4 KiB | `other` |
+| [latest-macos.json](https://github.com/wici-ai/inferssd/releases/download/261225.846/latest-macos.json) | 608 B | `native/darwin/x64` |
+| [latest-windows-cuda.json](https://github.com/wici-ai/inferssd/releases/download/261225.846/latest-windows-cuda.json) | 825 B | `native/win/x64` |
+| [latest-windows-vulkan.json](https://github.com/wici-ai/inferssd/releases/download/261225.846/latest-windows-vulkan.json) | 678 B | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ inferssd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:48:35Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:47:27Z._
