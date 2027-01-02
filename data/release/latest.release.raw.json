@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 28245072,
       "digest": "sha256:e631f20bf0f4bfb2c003c611be4d3cfad209b25f101eca8612d6f727d4123d72",
-      "download_count": 62,
+      "download_count": 74,
       "created_at": "2026-12-29T08:52:57Z",
       "updated_at": "2026-12-29T08:53:13Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/inferssd-261229.900-macos-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 749990252,
       "digest": "sha256:a8dbe1e6af9e0e6e2dd6ea2d2dfeb262b6670b51b4ff0032a9e70c746b1113b9",
-      "download_count": 296,
+      "download_count": 368,
       "created_at": "2026-12-29T08:52:57Z",
       "updated_at": "2026-12-29T08:54:49Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/inferssd-261229.900-windows-x64-cuda.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 56592729,
       "digest": "sha256:8d91e7920fa5ad33c9a7ffc818524ed5a92d0cbee08d6c1a37c40bf745eed3df",
-      "download_count": 73,
+      "download_count": 111,
       "created_at": "2026-12-29T08:52:57Z",
       "updated_at": "2026-12-29T08:53:01Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/inferssd-261229.900-windows-x64-vulkan.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 46678,
       "digest": "sha256:0e2bd638000613f2f36c347edca0c66766026883086fb9979959f2a6e8f6da8f",
-      "download_count": 69,
+      "download_count": 114,
       "created_at": "2026-12-29T08:52:57Z",
       "updated_at": "2026-12-29T08:52:58Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/install.ps1"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12653,
       "digest": "sha256:32e9082b06ee1733f58c4bbd08072f069145c11dfde7b8b05fdcb033b6194502",
-      "download_count": 104,
+      "download_count": 141,
       "created_at": "2026-12-29T08:52:57Z",
       "updated_at": "2026-12-29T08:52:58Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/install.sh"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 608,
       "digest": "sha256:e440c0ba4b740243bb8868c2b2fb9b061794dbcf12dc1d6d104c9990cc0db178",
-      "download_count": 31,
+      "download_count": 39,
       "created_at": "2026-12-29T08:52:58Z",
       "updated_at": "2026-12-29T08:52:59Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/latest-macos.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 825,
       "digest": "sha256:cbe3c5ee32e5e9fe902c301df450469511e404d63d2180709f428f28f4fbfe03",
-      "download_count": 80,
+      "download_count": 103,
       "created_at": "2026-12-29T08:52:58Z",
       "updated_at": "2026-12-29T08:52:59Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/latest-windows-cuda.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 678,
       "digest": "sha256:5ff85aa2fac2aea9eca6f3a4a048a852e1e3ca05afba57468f6b596880085f94",
-      "download_count": 25,
+      "download_count": 40,
       "created_at": "2026-12-29T08:52:59Z",
       "updated_at": "2026-12-29T08:52:59Z",
       "browser_download_url": "https://github.com/wici-ai/inferssd/releases/download/261229.900/latest-windows-vulkan.json"
